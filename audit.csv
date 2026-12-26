@@ -1,0 +1,5 @@
+Dimension,Cohort,TN,FP,FN,TP
+race_group,Non-White,7,118,11,784
+race_group,White,0,158,0,4419
+gender,female,6,145,6,2231
+gender,male,1,131,5,2972
