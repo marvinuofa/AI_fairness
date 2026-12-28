@@ -33,4 +33,3 @@ The chart uses only the supplied four aggregate rows. TN, FP, FN and TP count tr
 To refit, supply your own authorized copy of the CMPUT 200 law dataset outside this folder and run `python analyze.py /path/to/law.csv`. This replaces audit.csv. The original data and assignment notebook are excluded.
 
 The analysis retained 21,985 complete records for the selected variables. It used a stratified 75/25 split with seed 42, one-hot encoded race group and gender, and standardized LSAT, undergraduate GPA, full-time status, family income and school tier. The model used the demographic variables as inputs as well as for auditing. This is an educational analysis, unsuitable for admissions decisions.
-# AI_fairness
