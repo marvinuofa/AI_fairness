@@ -1,4 +1,4 @@
-# Bar exam predictions and fairness
+# AI Fairness: Bar exam data
 
 A logistic regression model achieved **94.78% accuracy** on 5,497 held-out records, yet detected only **7 of 283 failures**. Simply predicting a pass for everyone got four more predictions right. For a team trying to identify students who need support, overall accuracy hides the most consequential error.
 
