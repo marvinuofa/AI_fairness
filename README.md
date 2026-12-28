@@ -18,15 +18,6 @@ Pass is positive. A false positive is a predicted pass for someone who failed. T
 
 Equalized odds compares both true and false positive rates. The analysis uses the assignment's binary groupings. These hide within-group variation, and the small failure counts limit precision. Observed differences alone cannot establish causation or discrimination. A next step would be to compare thresholds and class weighting on separate validation data.
 
-## Use the visual in Power BI Desktop
-
-The screenshots render the Python visual locally. This repository contains the visual source and aggregate data. It does not include a PBIX file.
-
-1. On Windows, configure a Python environment with pandas and matplotlib under Power BI Desktop's Python scripting settings.
-2. Import audit.csv using Get data > Text/CSV. Keep the four counts as whole numbers.
-3. Add a single-select slicer for Dimension and select race_group or gender. Each dimension describes the same test set. Never sum across both. The script defaults to race_group when both are present.
-4. Add a Python visual and enable scripts after reviewing the code. Drag all six columns to Values using their original names and choose Don't summarize. Keep both cohorts visible.
-5. Paste powerbi_visual.py below the generated dataset preamble. Run and resize the visual to 16:9. Switch the slicer to verify the last gap changes between 5.60 and 3.22 pp. Save the report as a PBIX.
 
 ## Reproduce locally
 
